@@ -1,7 +1,7 @@
 {
     "name": "marekskopal/typo3-recipe",
     "type": "typo3-cms-extension",
-    "description": "Food recipes extension of plugin tx_news for TYPO3 CMS",
+    "description": "Recipe - Food recipes extension of plugin tx_news for TYPO3 CMS",
     "keywords": [
       "TYPO3",
       "recipes"
@@ -31,7 +31,11 @@
     },
     "extra": {
         "typo3/cms": {
-            "extension-key": "ms_recipe"
+            "extension-key": "ms_recipe",
+            "version": "2.1.0",
+            "Package": {
+                "providesPackages": {}
+            }
         }
     },
     "require-dev": {
